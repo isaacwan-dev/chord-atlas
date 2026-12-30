@@ -1,0 +1,25 @@
+{
+  "name": "chord-atlas",
+  "version": "1.0.0",
+  "description": "A chord-based library for  ff",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isaacwan-dev/chord-atlas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/isaacwan-dev/chord-atlas/issues"
+  },
+  "homepage": "https://github.com/isaacwan-dev/chord-atlas#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
