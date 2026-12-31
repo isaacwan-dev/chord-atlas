@@ -27,7 +27,7 @@ function logPoint(point: Pointlike) {
 }
 
 function logName(nameable: Named) {
-    console.log("My name is:" + nameable.name);
+    console.log("My name is: " + nameable.name);
 }
 
 const hello = {
@@ -38,4 +38,17 @@ const hello = {
 
 logPoint(hello);
 logName(hello);
+
+
+// Accessing the property 'toLowerCase'
+// on 'message' and then calling it
+message.toLowerCase();
+// Calling 'message'
+message();
+
+const message = "Hello World!";
+
+// static type-checker like TypeScript does
+// Static type systems describe the shapes and behaviors of what our values will be
+// when we run our programs.
 
